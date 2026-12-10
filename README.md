@@ -9,6 +9,9 @@ Ressources (images et polices) de l'emailing d'invitation aux portes ouvertes Î
 
 Images des 5 newsletters régionales, servies via GitHub Pages :
 
-`https://brolegacy.github.io/ilot9-emailing/edf-sei-1ert-2027/<region>/images/<fichier>`
+`https://brolegacy.github.io/ilot9-emailing/edf-sei-1ert-2027/<region>/img/<fichier>`
+
+`img/` contient le découpage au pixel près des maquettes (version actuelle) ; `images/` correspond à la première version et n'est plus utilisé.
+La police EDF 2020 (WOFF2) est dans `edf-sei-1ert-2027/fonts/`.
 
 Régions : `corse`, `guadeloupe`, `guyane`, `la-reunion`, `martinique`.
