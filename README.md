@@ -11,7 +11,7 @@ Images des 5 newsletters régionales, servies via GitHub Pages :
 
 `https://brolegacy.github.io/ilot9-emailing/edf-sei-1ert-2027/<region>/img/<fichier>`
 
-`img/` contient le découpage au pixel près des maquettes (version actuelle) ; `images/` correspond à la première version et n'est plus utilisé.
+`img/` contient le découpage au pixel près des maquettes (version desktop) et les visuels `m-*.jpg` de la version mobile ; `images/` contient les photos, pictos et logos réutilisés par la version mobile.
 La police EDF 2020 (WOFF2) est dans `edf-sei-1ert-2027/fonts/`.
 
 Régions : `corse`, `guadeloupe`, `guyane`, `la-reunion`, `martinique`.
